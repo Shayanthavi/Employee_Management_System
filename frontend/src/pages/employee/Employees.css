@@ -1,0 +1,140 @@
+/* Employees page custom styles matching header color scheme */
+
+.employees-container {
+  padding: 2rem 2rem 1.5rem 2rem;
+}
+
+.employees-title {
+  color: #fff;
+  font-weight: bold;
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  letter-spacing: 1px;
+}
+
+.employees-controls {
+  margin-bottom: 1.5rem;
+}
+
+.search-bar {
+  max-width: 260px;
+}
+
+.filter-dropdown {
+  max-width: 180px;
+}
+
+.add-employee-btn {
+  background: #fff !important;
+  color: #c84662 !important;
+  border: none;
+  font-weight: 600;
+  font-size: 1rem;
+  border-radius: 8px;
+  padding: 8px 24px;
+  box-shadow: 0 2px 8px rgba(200,70,98,0.10);
+  transition: background 0.2s, color 0.2s;
+  width: auto;
+  display: inline-block;
+  margin-left: auto;
+}
+.add-employee-btn:hover {
+  background: #c84662 !important;
+  color: #fff !important;
+}
+
+.employees-table {
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(200,70,98,0.08);
+}
+
+.employees-table th {
+  background: #c84662;
+  color: #fff;
+  font-weight: 600;
+  font-size: 1.1rem;
+  border: none;
+}
+
+.employees-table td {
+  background: #fff;
+  color: #333;
+  font-size: 1rem;
+  border: none;
+}
+
+.employees-table td:last-child {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Modal styling for consistency */
+.modal-content {
+  border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(200,70,98,0.12);
+  border: none;
+}
+.modal-header {
+  background: linear-gradient(90deg, #c84662 0%, #d29999 100%);
+  color: #fff;
+  border-bottom: none;
+  border-radius: 16px 16px 0 0;
+}
+.modal-title {
+  color: #fff;
+  font-weight: 600;
+  font-size: 1.3rem;
+}
+.modal-footer {
+  border-top: none;
+  background: #f8f8f8;
+  border-radius: 0 0 16px 16px;
+}
+.modal-body {
+  background: #fff;
+  padding: 1.5rem 1.5rem 1rem 1.5rem;
+}
+/* Form fields in modal */
+.modal-body .form-label {
+  color: #c84662;
+  font-weight: 500;
+}
+.modal-body .form-control {
+  border-radius: 8px;
+  border: 1px solid #d29999;
+  font-size: 1rem;
+  margin-bottom: 1rem;
+}
+.modal-footer .btn-primary {
+  background: #c84662 !important;
+  border: none;
+  font-weight: 600;
+  border-radius: 8px;
+  padding: 8px 24px;
+}
+.modal-footer .btn-secondary {
+  border-radius: 8px;
+  padding: 8px 24px;
+}
+
+.action-icon-btn {
+  background: none;
+  border: none;
+  padding: 4px;
+  color: #c84662;
+  font-size: 1.35rem;
+  cursor: pointer;
+  transition: color 0.2s;
+  display: flex;
+  align-items: center;
+}
+.action-icon-btn:hover {
+  color: #a12d47;
+}
+.action-icon-btn:focus {
+  outline: none;
+  box-shadow: none;
+}
